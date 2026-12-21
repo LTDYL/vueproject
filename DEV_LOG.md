@@ -122,3 +122,10 @@
 | **动态组件 `<component :is>` + `shallowRef`** | 点击工具栏「卡片视图 / 表格视图」按钮，在 `MemeGridView`（卡片墙）和 `MemeTableView`（管理表格）之间流畅切换，写法与课堂 `component_foundation` 完全一致 | `src/views/GalleryView.vue`、`src/components/MemeGridView.vue`、`src/components/MemeTableView.vue` |
 | **组件缓存 `<KeepAlive>`** | 表格视图中有一个「显示备注列」开关（局部状态 `showDesc`）；关掉它后切回卡片视图再切回表格视图，**开关状态依然被保留不会被重置**，答辩时一眼可见缓存效果 | `src/views/GalleryView.vue`、`src/components/MemeTableView.vue` |
 | **Element Plus 表格与作用域插槽** | 使用表格（[Table](https://element-plus.org/zh-CN/component/table.html)）、开关（[Switch](https://element-plus.org/zh-CN/component/switch.html)）和按钮组（[Button 按钮组](https://element-plus.org/zh-CN/component/button.html#按钮组)），在表格列里通过 `#default="{ row }"` 自定义缩略图、标签列表和操作按钮 | `src/components/MemeTableView.vue`、`src/views/GalleryView.vue` |
+
+---
+
+## 三、架构总结与后续展望（答辩参考）
+
+- **当前定位**：纯前端零依赖可运行闭环——用 Axios + Mock.js 模拟初始列表接口，用 Pinia 持久化（`localStorage`）保存新增、编辑、收藏与删除，确保本地 `yarn dev` 即可完整演示。
+- **扩展方向**：所有数据读写已统一封装在 `src/store/stash.js` 的 `actions` 中；后续只需将增删改查动作替换为真实后端 REST 接口（`POST / PUT / DELETE`）与对象存储，即可平滑升级为支持大容量图片与跨设备同步的全栈系统。
