@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300">
+  <rect width="400" height="300" rx="20" fill="#e0e7ff"/>
+  <rect x="96" y="76" width="208" height="114" rx="48" fill="#4f46e5" stroke="#1e1b4b" stroke-width="5"/>
+  <path d="M148 114 V152 M129 133 H167" stroke="#ffffff" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="242" cy="122" r="9" fill="#fbbf24"/>
+  <circle cx="264" cy="142" r="9" fill="#34d399"/>
+  <circle cx="226" cy="144" r="9" fill="#f472b6"/>
+  <rect x="44" y="218" width="312" height="52" rx="14" fill="#1e1b4b"/>
+  <text x="200" y="252" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="24" font-weight="700" fill="#e0e7ff">赢完这把就睡觉！</text>
+</svg>
